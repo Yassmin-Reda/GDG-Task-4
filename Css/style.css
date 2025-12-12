@@ -1,0 +1,381 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+    color: white;
+}
+/* 
+font{
+    font-family: "Caveat", serif; 
+    font-family: "Nunito", serif;
+} */
+
+li{
+    list-style-type: none;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+}
+
+figure img{
+    width: 100%;
+    display: block;
+}
+
+/* -------------header&nav--------------- */
+
+header{
+    display: flex;
+    height: 90px;
+    position: absolute;
+    align-items: center;
+    
+}
+
+header span{
+    font-family: "Caveat", serif; 
+    font-size: 50px;
+    font-weight: bold;
+    margin-left:280px;
+}
+
+header nav{
+    display: flex;
+    margin-left: 380px;
+    font-size: 20px;
+    float: left;
+}
+
+header nav a{
+    margin-left: 25px;
+    position: relative;
+    /* color: #e32c89; */
+    /* color:#57575d ; */
+    /* color: #c40068; */
+    /* color: #f9e4e3; */
+    /* color: #F6D5E1; */
+    /* color: #A01363; */
+    /* color: #791B5F; */
+    /* color: #0A0F0C; */
+    /* color: #FFCCE0; */
+    /* color: #000000; */
+    /* color: #A01363; */
+    color: #ffe3ee;
+}
+
+/* -------------nav-line-link-a------------- */
+
+header nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    height: 1px;
+    width: 0;
+    background: #ffe3ee;
+    transition: width 0.3s ease;
+}
+
+header nav a:hover::after {
+    width: 100%;
+}
+
+/* --------------main-Hero-sec----------------------- */
+
+.hero-sec{
+    background: url(../images/background.png)center/cover no-repeat;
+    height: 100vh;
+    width: 100%;
+}
+
+.content-hero{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+.content-hero p{
+    font-family: "Caveat", serif; 
+    font-size: 60px;
+    font-weight: bold;
+    margin-left: 80px;
+}
+
+.content-hero h1{
+    color: #F6D5E1;
+    font-size: 110px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* --------------main-about-sec----------------------- */
+.about-sec{
+    display: flex;
+    margin-top: 10px;
+}
+
+.about-sec .card-left-about{
+    background-color: #f9e4e3;
+    margin-right: 20px;
+    display: flex;
+    height: 400px;
+    width: 60%;
+    font-family: "Nunito", serif;
+}
+
+.about-sec .card-left-about .content-left-about{
+    text-align: center;
+    padding: 20px;
+}
+
+.about-sec .card-left-about .content-left-about h2{
+    color: #c40068;
+    font-weight: bold;
+    font-size: 25px;
+}
+.about-sec .card-left-about .content-left-about .line-bouton {
+    width: 137px;
+    height: 2px;
+    background: #c40068;
+    margin: 2px 0 0 198px;
+}
+
+.about-sec .card-left-about .content-left-about p{
+    color: black;
+    line-height: 38px;
+    font-size: 23px;
+    font-weight: 500;
+    margin: 30px 0;
+}
+
+.about-sec .card-left-about .content-left-about span{
+    display: block;
+    color: #c40068;
+    font-size: 25px;
+    font-weight: 900;
+}
+
+.about-sec .card-left-about .content-left-about button i ,.sec-cards .cards .card button i{
+    font-size: 18px;
+    margin-right: 3px;
+}
+
+.about-sec .card-left-about .content-left-about button ,.sec-cards .cards .card button{
+    background-color: #c40068;
+    color: white;
+    border-radius: 40px;
+    border: none;
+    padding: 10px 25px;
+    font-size: large;
+    margin-top: 12px;
+    transition: all 0.5s ease-out;
+}
+
+.about-sec .card-left-about .content-left-about button:hover{
+    background-color: black;
+    cursor: pointer;
+}
+/* ----------card-right-about--------- */
+
+.about-sec .card-right-about {
+    text-align: center;
+    width: 40%;
+    padding: 10px;
+    font-family: "Nunito", serif;
+}
+
+.about-sec .card-right-about h2{
+    margin-bottom: 10px;
+    color: #ffe3ee;
+}
+
+
+.about-sec .card-right-about p:first-of-type{
+    color:#929296 ;
+    /* line-height: px; */
+    font-size: 20px;
+    font-weight: 500;
+    margin: 15px 0;
+}
+
+.about-sec .card-right-about p:nth-of-type(2){
+    color:#c40068 ;
+    font-size: 20px;
+    font-weight: 500;
+    margin: 15px 0;
+}
+
+.about-sec .card-right-about span i{
+    font-size: 35px;
+    margin: 50px 40px 0 35px;
+    transition: all 0.5s ease-out;
+}
+
+.about-sec .card-right-about span i:hover , footer .social a i:hover{
+    color: #c40068;
+}
+
+/* -------------------------cards---------------------- */
+.sec-cards h2{
+    margin-top: 30px;
+    font-family: "Nunito", serif;
+    font-weight: bold;
+    font-size: 35px;
+}
+
+.sec-cards .cards{
+    display: flex;
+    margin: 60px 0;
+    width: 90%;
+    margin: auto;
+}
+
+.sec-cards .card{
+    border-radius: 45px;
+    text-align: center;
+    padding-bottom: 30px;
+    margin: 25px 20px;
+}
+
+.sec-cards .sub-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.sec-cards .layer{
+    background-color: rgba(0, 0, 0, 0.526);
+    position: absolute;
+    border-radius: 40px;
+    top: 100%;
+    height: 100%;
+    padding: 70px 20px;
+    font-family: "Nunito", serif;
+    transition: all 1s ease;
+}
+
+.sec-cards .sub-card:hover .layer{
+    top: 0%;
+}
+
+.sec-cards .layer h3{
+    margin: 40px 0;
+    font-weight: bold;
+    font-size: 35px;
+}
+
+.sec-cards .price{
+    margin: 20px 0 10px 0;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.sec-cards .price del{
+    color:#929296;
+    margin-left: 150px;
+}
+
+
+.sec-cards .cards .card button:hover{
+    background-color: white;
+    color: #c40068;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* -------------------------background---------------------- */
+.background{
+    background: url(../images/lizzie-BqYoSL76lGo-unsplash\ 2.png)center/cover no-repeat;
+    height: 50vh;
+    width: 100%;
+    background-attachment: fixed;
+}
+/* -------------------------Footer---------------------- */
+footer .links-footer{
+    display: flex;
+    font-family: "Nunito", serif;
+}
+
+footer .column{
+    margin: 20px 83px; 
+} 
+
+footer .column h3{
+    margin: 10px 0 25px 0;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+footer .column ul li{
+    margin: 15px 0;
+}
+
+footer .column ul li a , footer .social a i{
+    color:#929296;
+}
+
+footer .social{
+    margin-left: 43%;
+}
+
+footer .social a i{
+    margin: 15px 15px 40px 10px;
+    font-size: 25px;
+    transition: all 0.5s ease-out;
+}
+
