@@ -82,9 +82,9 @@ header nav a::after {
     left: 0;
     bottom: -4px;
     height: 1px;
-    width: 0;
+    /* width: 0; */
     background: #ffe3ee;
-    transition: width 0.3s ease;
+    /* transition: width 0.3s ease; */
 }
 
 header nav a:hover::after {
@@ -237,9 +237,10 @@ header nav a:hover::after {
 
 .sec-cards .cards{
     display: flex;
-    margin: 60px 0;
+    margin: 60px 0 60px 800px;
     width: 90%;
     margin: auto;
+    /* flex-wrap: wrap; */
 }
 
 .sec-cards .card{
@@ -293,51 +294,6 @@ header nav a:hover::after {
     color: #c40068;
     cursor: pointer;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* -------------------------background---------------------- */
 .background{
     background: url(../images/lizzie-BqYoSL76lGo-unsplash\ 2.png)center/cover no-repeat;
